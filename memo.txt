@@ -1,0 +1,33 @@
+ROS2话题发布格式：
+ros2 topic pub /cmd_vel geometry_msgs/msg/Twist "{linear: {x: 2.0, y: 0.0, z: 0.0}, angular: {x: 0.0, y: 0.0, z: 1.8}}"
+
+挂载can
+bash ~/tracer_ws/src/ugv_sdk/scripts/bringup_can2usb_500k.bash 
+一键启用脚本：
+ros2 launch ros_udp_bridge MID360Pos.launch.py
+保存激光雷达建图：
+ros2 service call /map_save std_srvs/srv/Trigger
+pcd格式转换：
+source pcd2pgm/install/setup.sh
+ros2 launch pcd2pgm pcd2pgm.launch.py
+ros2 run nav2_map_server map_saver_cli -f map_724
+
+保存地图：
+ros2 run nav2_map_server map_saver_cli -t map -f fishbot_map
+nav2加载地图：
+ros2 run nav2_map_server map_server --ros-args --param yaml_filename:=map.yaml
+
+NAV2建图
+source install/setup.bash
+ros2 launch fishbot_cartographer cartographer.launch.py
+
+建图
+sudo vim /opt/ros/humble/share/slam_toolbox/config/mapper_params_online_sync.yaml
+
+导航
+source install/setup.bash
+ros2 launch fishbot_navigation2 navigation2.launch.py use_sim_time:=True
+
+ros2 run rqt_tf_tree rqt_tf_tree --force-discover
+1.小车开机 2.激光雷达开机 3.RK3588开机
+

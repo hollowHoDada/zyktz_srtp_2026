@@ -1,0 +1,16 @@
+uint16 tar_num                  #总分路径个数2
+uint16 rest_tar_num             #剩余分路径个数2
+uint16 des_num                  #目标点个数1
+uint16 rest_des_num             #剩余目标点个数
+uint16[1000] line_num           #该分路径下有多少个路径点2
+uint16[1000] rest_line_num      #该分路径下剩余多少个路径点2
+Row[1000] target_posx           #该分路径下对应路径点x坐标2
+Row[1000] target_posy           #该分路径下对应路径点y坐标2
+float32 now_x                   #当前x坐标1
+float32 now_y                   #当前y坐标1
+float32[1000]  target_x         #目标x坐标1
+float32[1000] target_y          #目标y坐标1
+uint8 start_num                 #按下确定的次数1
+float32 now_target_x            #下一个目标x坐标2
+float32 now_target_y            #下一个目标y坐标2
+uint8[1000] turn_action                  #转向动作

@@ -1,0 +1,37 @@
+[1.739s] Invoking command in '/home/rock/ws_user/src/robot_navigator': PYTHONPATH=/home/rock/ws_user/src/robot_navigator/build/robot_navigator/prefix_override:/home/rock/ws_user/src/robot_navigator/install/robot_navigator/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base build/robot_navigator build --build-base /home/rock/ws_user/src/robot_navigator/build/robot_navigator/build install --record /home/rock/ws_user/src/robot_navigator/build/robot_navigator/install.log --single-version-externally-managed
+[2.111s] running egg_info
+[2.111s] creating build/robot_navigator/robot_navigator.egg-info
+[2.112s] writing build/robot_navigator/robot_navigator.egg-info/PKG-INFO
+[2.112s] writing dependency_links to build/robot_navigator/robot_navigator.egg-info/dependency_links.txt
+[2.112s] writing entry points to build/robot_navigator/robot_navigator.egg-info/entry_points.txt
+[2.113s] writing requirements to build/robot_navigator/robot_navigator.egg-info/requires.txt
+[2.113s] writing top-level names to build/robot_navigator/robot_navigator.egg-info/top_level.txt
+[2.114s] writing manifest file 'build/robot_navigator/robot_navigator.egg-info/SOURCES.txt'
+[2.116s] reading manifest file 'build/robot_navigator/robot_navigator.egg-info/SOURCES.txt'
+[2.117s] writing manifest file 'build/robot_navigator/robot_navigator.egg-info/SOURCES.txt'
+[2.117s] running build
+[2.118s] running build_py
+[2.118s] creating /home/rock/ws_user/src/robot_navigator/build/robot_navigator/build
+[2.119s] creating /home/rock/ws_user/src/robot_navigator/build/robot_navigator/build/lib
+[2.119s] creating /home/rock/ws_user/src/robot_navigator/build/robot_navigator/build/lib/robot_navigator
+[2.120s] copying robot_navigator/__init__.py -> /home/rock/ws_user/src/robot_navigator/build/robot_navigator/build/lib/robot_navigator
+[2.120s] copying robot_navigator/simple_navigator.py -> /home/rock/ws_user/src/robot_navigator/build/robot_navigator/build/lib/robot_navigator
+[2.121s] running install
+[2.122s] running install_lib
+[2.122s] creating /home/rock/ws_user/src/robot_navigator/install/robot_navigator/lib/python3.10/site-packages/robot_navigator
+[2.123s] copying /home/rock/ws_user/src/robot_navigator/build/robot_navigator/build/lib/robot_navigator/__init__.py -> /home/rock/ws_user/src/robot_navigator/install/robot_navigator/lib/python3.10/site-packages/robot_navigator
+[2.123s] copying /home/rock/ws_user/src/robot_navigator/build/robot_navigator/build/lib/robot_navigator/simple_navigator.py -> /home/rock/ws_user/src/robot_navigator/install/robot_navigator/lib/python3.10/site-packages/robot_navigator
+[2.124s] byte-compiling /home/rock/ws_user/src/robot_navigator/install/robot_navigator/lib/python3.10/site-packages/robot_navigator/__init__.py to __init__.cpython-310.pyc
+[2.124s] byte-compiling /home/rock/ws_user/src/robot_navigator/install/robot_navigator/lib/python3.10/site-packages/robot_navigator/simple_navigator.py to simple_navigator.cpython-310.pyc
+[2.124s] running install_data
+[2.125s] creating /home/rock/ws_user/src/robot_navigator/install/robot_navigator/share/ament_index
+[2.125s] creating /home/rock/ws_user/src/robot_navigator/install/robot_navigator/share/ament_index/resource_index
+[2.126s] creating /home/rock/ws_user/src/robot_navigator/install/robot_navigator/share/ament_index/resource_index/packages
+[2.127s] copying resource/robot_navigator -> /home/rock/ws_user/src/robot_navigator/install/robot_navigator/share/ament_index/resource_index/packages
+[2.127s] copying package.xml -> /home/rock/ws_user/src/robot_navigator/install/robot_navigator/share/robot_navigator
+[2.128s] running install_egg_info
+[2.128s] Copying build/robot_navigator/robot_navigator.egg-info to /home/rock/ws_user/src/robot_navigator/install/robot_navigator/lib/python3.10/site-packages/robot_navigator-0.0.0-py3.10.egg-info
+[2.129s] running install_scripts
+[2.158s] Installing simple_navigator script to /home/rock/ws_user/src/robot_navigator/install/robot_navigator/lib/robot_navigator
+[2.159s] writing list of installed files to '/home/rock/ws_user/src/robot_navigator/build/robot_navigator/install.log'
+[2.220s] Invoked command in '/home/rock/ws_user/src/robot_navigator' returned '0': PYTHONPATH=/home/rock/ws_user/src/robot_navigator/build/robot_navigator/prefix_override:/home/rock/ws_user/src/robot_navigator/install/robot_navigator/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 setup.py egg_info --egg-base build/robot_navigator build --build-base /home/rock/ws_user/src/robot_navigator/build/robot_navigator/build install --record /home/rock/ws_user/src/robot_navigator/build/robot_navigator/install.log --single-version-externally-managed

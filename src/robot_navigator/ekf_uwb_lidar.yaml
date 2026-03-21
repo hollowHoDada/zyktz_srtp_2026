@@ -1,0 +1,50 @@
+ekf_filter_node:
+  ros__parameters:
+    # 基本配置
+    frequency: 50.0
+    sensor_timeout: 0.1
+    two_d_mode: true
+    world_frame: odom
+    
+    # 输入数据配置
+    odom0: /Odometry
+    odom1: /uwb_odometry
+    odom2: /odom
+    
+    # 激光雷达Odom配置 (含角度)
+    
+    # 激光雷达Odom配置 (含角度)
+    odom0_config: [true,  true,  false,  # X,Y,Yaw
+                   false, false, false,  # 不使用线速度
+                   true,  true,  false,  # 使用角度
+                   false, false, false,  # 不使用角速度
+                   false, false, false]  # 不使用加速度
+    
+    odom0_differential: false
+    odom0_relative: false
+    odom0_queue_size: 10
+    odom0_pose_rejection_threshold: 3.0
+    
+    # UWB配置 (仅位置)
+    odom1_config: [true,  true,  false,  # 仅X,Y
+                   false, false, false,
+                   false, false, false,
+                   false, false, false,
+                   false, false, false]
+    
+    odom1_differential: true        # 处理UWB的绝对坐标
+    odom1_relative: false
+    odom1_queue_size: 10
+    odom1_pose_rejection_threshold: 5.0
+
+    # UWB配置 (仅位置)
+    odom2_config: [true,  true,  false,  # 仅X,Y
+                   false, false, false,
+                   true, true, false,
+                   false, false, false,
+                   false, false, false]
+    
+    odom2_differential: false        # 处理UWB的绝对坐标
+    odom2_relative: false
+    odom2_queue_size: 10
+    odom2_pose_rejection_threshold: 5.0
